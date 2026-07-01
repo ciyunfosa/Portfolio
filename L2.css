@@ -1,0 +1,133 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin:0px;
+  padding: 20px;
+  background-color: #EEF7FF ;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#Main {
+  height: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 15px;
+}
+#Info {
+  display: flex;
+  align-items: center;
+  flex-direction:column;
+  gap: 15px;
+  margin-left: 15px;
+}
+#Skill{
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  justify-content: space-between;
+}
+#cat{
+  height: 100px;
+  width: 100px;
+  border-radius: 200px;
+  transition: 0.3s;
+}
+#project-card{
+  display: flex;
+  gap: 90px;
+}
+.img {
+  width: 300px;
+  height: 335px;
+  transition: 0.6s;
+  border-radius: 25px;
+  box-shadow: 0 10px 20px rgb(0,0,0,0.125);
+  
+}
+.img:hover {
+  cursor: pointer;
+  transform: translateY(-15px)scale(1.05);
+  border: 3px solid  #0A0B0D;
+  
+}
+#cat:hover {
+  transform: translateX(-5px)scale(1.05);
+}
+.button{
+  background-color:#E1E1E9;
+  border: 2px solid black;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgb(0,0,0,0.125);
+}
+.button:hover {
+  cursor: pointer;
+  color: white;
+  transform: translateY(-15px)scale(1.08);
+  background-color: #0A0B0D;
+}
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+p,button {
+  font-size: 17px;
+}
+.text-info{
+  cursor: pointer;
+  margin-top: 40px;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+}
+.block {
+  border: 5px solid #DADAFBAB;
+  margin-top: 35px;
+  width: 300px;
+  height: 335px;
+  background-color: #DADAFBAB;
+  border-radius: 20px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgb(0,0,0,0.1);
+}
+.block:hover {
+  transition: 0.3s;
+  border: none;
+  transform: translateY(-15px)scale(1.05);
+  box-shadow: 0 20px 8px rgb(0,0,0,0.2);
+  background-color: #200C4A;
+  color: white;
+}
+.text {
+  padding-top: 20px;
+  font-size: 30px;
+  text-align: center;
+  transition: 0.3s;
+}
+.block:hover .text{
+  transform: translateY(-5px);
+}
+#contact {
+  border-top: 6px solid #5A3CA6;
+  margin-top: 15%;
+  border-radius: 20px;
+  margin-bottom: 0px;
+  text-align: left;
+  background: #3D2471;
+  color: #fff;
+  padding: 6px;
+}
+
+.button2{
+  color: white;
+  text-decoration: none;
